@@ -1,6 +1,7 @@
 {
   "name": "forza-dashboard",
   "version": "0.1.0",
+  "description": "Forza Dashboard",
   "private": true,
   "scripts": {
     "dev": "next dev",
